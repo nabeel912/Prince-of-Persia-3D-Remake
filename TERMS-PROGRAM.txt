@@ -1,0 +1,7 @@
+PRINCE OF PERSIA 3D REMAKE - TERMS FOR THE PROGRAM
+Copyright (c) 2026 Nabeel Aljaroudi. All rights reserved.
+
+You may download the program from its official page and play it, free of charge, and show it in videos and streams.
+You may not sell it, upload it elsewhere, change it, or take its 3D models, moves, sounds, pictures or code out of it to use in something else.
+The files marked "MIT" in the repository, and the parts by others listed in "licenses", have their own terms.
+The program comes as it is, without any guarantee. No files of the 1989 game are included.
