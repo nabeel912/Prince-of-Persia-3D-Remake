@@ -4,6 +4,8 @@
 
 ![The same moment in four looks](docs/four-looks.jpg)
 
+Watch the video: https://youtu.be/O7oN7OP3f_4
+
 ## Play
 1. Download `PrinceOfPersia3D.exe` from [Releases](../../releases/latest). It is one file: nothing to install.
 2. Start it and give it **your own** copy of the DOS game: `PRINCE.EXE`, or the ZIP it came in.
